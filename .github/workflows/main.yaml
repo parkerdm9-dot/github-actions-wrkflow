@@ -1,11 +1,12 @@
 name: My github actions workflow
+
 on: [push]
 
 jobs:
   TestingGithub:
-  runs-on: ubuntu-latest
-  steps:
-    - name: Hello
-      run: echo "Hello Github, actions"
-    - name: Display repo name
-      run: echo "This workflow is running in ${{ github.repository }}" 
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello
+        run: echo "Hello Github, actions"
+      - name: Display repo name
+        run: echo "This workflow is running in ${{ github.repository }}"
